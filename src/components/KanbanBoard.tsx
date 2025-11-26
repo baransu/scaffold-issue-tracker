@@ -57,7 +57,7 @@ export default function KanbanBoard() {
 
   return (
     <div className="flex-1 overflow-x-auto overflow-y-hidden">
-      <div className="flex h-full gap-4 p-6 min-w-max">
+      <div className="flex h-full gap-4 p-6 min-w-max bg-gradient-to-r from-[#00FF00] to-[#FF0000] bg-cover">
         {columns.map((status) => {
           const columnIssues = filteredIssues.filter(
             (issue) => issue.status === status
