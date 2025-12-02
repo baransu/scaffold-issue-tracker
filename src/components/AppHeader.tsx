@@ -17,10 +17,10 @@ export default function AppHeader() {
               />
             </svg>
           </div>
-          <span className="font-semibold text-text-primary">PlsFix</span>
+          <span className="font-semibold text-text-primary">plsfix</span>
         </div>
         <span className="text-text-tertiary text-sm">/</span>
-        <span className="text-text-secondary text-sm">Engineering</span>
+        <span className="text-text-secondary text-sm">SpecOps</span>
       </div>
 
       <div className="flex-1 max-w-md">
