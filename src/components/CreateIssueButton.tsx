@@ -52,7 +52,7 @@ export default function CreateIssueButton() {
     <>
       <button
         onClick={() => setIsModalOpen(true)}
-        className="fixed bottom-8 right-8 w-14 h-14 bg-linear-purple hover:bg-linear-purple-hover text-text-inverse rounded-full shadow-lg flex items-center justify-center z-40 transition-colors"
+        className="fixed bottom-8 right-8 w-[92px] h-[92px] bg-[linear-gradient(135deg,_#04fe96_0%,_#ffd900_100%)] hover:bg-[linear-gradient(135deg,_#04fe96_0%,_#ffd900_100%)] text-text-inverse rounded-full shadow-lg flex items-center justify-center z-40 transition-colors"
         title="Create new issue"
       >
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
