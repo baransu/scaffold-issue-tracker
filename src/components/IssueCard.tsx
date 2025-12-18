@@ -22,7 +22,7 @@ export default function IssueCard({ issue }: IssueCardProps) {
     <>
       <div
         onClick={() => setIsModalOpen(true)}
-        className="bg-bg-elevated border border-border-primary rounded-lg p-3 hover:border-border-focus cursor-pointer transition-colors"
+        className="bg-[rgb(var(--card-highlight))] border border-dashed border-[rgb(var(--card-outline))] rounded-lg p-3 hover:border-[rgb(var(--card-outline))] cursor-pointer transition-colors"
       >
         <div className="flex items-start gap-2 mb-2">
           <span className={`text-sm font-medium ${priorityConfig.color}`}>

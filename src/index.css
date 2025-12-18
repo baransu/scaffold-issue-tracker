@@ -14,6 +14,7 @@
   --bg-tertiary: 243 244 246;
   --bg-elevated: 255 255 255;
   --bg-overlay: 0 0 0;
+  --card-highlight: 255 174 53 / 0.53;
 
   /* Text Colors */
   --text-primary: 31 35 40;
@@ -26,6 +27,7 @@
   --border-primary: 223 227 232;
   --border-secondary: 235 237 240;
   --border-focus: 94 114 210;
+  --card-outline: 29 24 15;
 
   /* Status Colors */
   --status-backlog: 139 149 158;
