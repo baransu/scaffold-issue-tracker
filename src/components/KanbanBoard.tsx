@@ -2,7 +2,7 @@ import { useLinear, Status } from "../context/LinearContext";
 import IssueCard from "./IssueCard";
 
 const STATUS_CONFIG: Record<Status, { label: string; color: string }> = {
-  backlog: { label: "Backlog", color: "text-status-backlog" },
+  backlog: { label: "Hello world!", color: "text-status-backlog" },
   todo: { label: "Todo", color: "text-status-todo" },
   "in-progress": { label: "In Progress", color: "text-status-progress" },
   "in-review": { label: "In Review", color: "text-status-review" },
