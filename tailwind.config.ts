@@ -60,6 +60,10 @@ export default {
         lg: "var(--shadow-lg)",
         xl: "var(--shadow-xl)",
       },
+      backgroundImage: {
+        "header-gradient":
+          "linear-gradient(90deg, #FF8C00 0%, #9333EA 50%, #EC4899 100%)",
+      },
       spacing: {
         18: "4.5rem",
         88: "22rem",

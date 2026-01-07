@@ -4,7 +4,7 @@ export default function AppHeader() {
   const { searchQuery, setSearchQuery } = useLinear();
 
   return (
-    <header className="h-14 border-b border-border-primary bg-bg-elevated flex items-center px-4 gap-4">
+    <header className="h-14 border-b border-border-primary bg-bg-elevated bg-header-gradient flex items-center px-4 gap-4">
       <div className="flex items-center gap-3">
         <div className="flex items-center gap-2">
           <div className="w-6 h-6 bg-linear-purple rounded flex items-center justify-center">
