@@ -15,6 +15,7 @@ export default {
           secondary: "rgb(var(--bg-secondary))",
           tertiary: "rgb(var(--bg-tertiary))",
           elevated: "rgb(var(--bg-elevated))",
+          header: "rgb(var(--bg-header))",
           overlay: "rgb(var(--bg-overlay))",
         },
         text: {
