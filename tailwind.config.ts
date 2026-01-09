@@ -65,6 +65,9 @@ export default {
         88: "22rem",
         128: "32rem",
       },
+      backgroundImage: {
+        "header-gradient": "var(--header-gradient)",
+      },
     },
   },
   plugins: [],
