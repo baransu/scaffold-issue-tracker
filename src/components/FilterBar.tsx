@@ -34,7 +34,7 @@ export default function FilterBar() {
   const unassignedCount = issues.filter((i) => !i.assignee).length;
 
   return (
-    <div className="border-b border-border-primary bg-bg-elevated px-6 py-3">
+    <div className="border-b border-border-primary bg-gradient-to-r from-[#d87b7b] to-[#737373] px-6 py-3">
       <div className="flex items-center gap-2 flex-wrap">
         <span className="text-sm text-text-secondary mr-2">Quick filters:</span>
 
