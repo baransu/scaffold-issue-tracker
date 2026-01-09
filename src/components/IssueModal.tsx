@@ -7,9 +7,9 @@ interface IssueModalProps {
 }
 
 const STATUS_OPTIONS: { value: Status; label: string }[] = [
-  { value: "backlog", label: "Backlog" },
-  { value: "todo", label: "Todo" },
-  { value: "in-progress", label: "In Progress" },
+  { value: "backlog", label: "test1" },
+  { value: "todo", label: "est2" },
+  { value: "in-progress", label: "est3" },
   { value: "in-review", label: "In Review" },
   { value: "done", label: "Done" },
 ];
