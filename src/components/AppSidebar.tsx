@@ -87,7 +87,7 @@ export default function AppSidebar() {
               strokeWidth="1.5"
             />
           </svg>
-          Backlog
+          test1
           <span className="ml-auto text-text-tertiary text-xs">
             {backlogCount}
           </span>

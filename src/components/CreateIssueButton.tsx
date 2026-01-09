@@ -131,9 +131,9 @@ export default function CreateIssueButton() {
                       onChange={(e) => setStatus(e.target.value as Status)}
                       className="w-full h-9 px-3 bg-bg-secondary rounded-lg text-sm text-text-primary cursor-pointer hover:bg-bg-tertiary"
                     >
-                      <option value="backlog">Backlog</option>
-                      <option value="todo">Todo</option>
-                      <option value="in-progress">In Progress</option>
+                      <option value="backlog">test1</option>
+                      <option value="todo">est2</option>
+                      <option value="in-progress">est3</option>
                       <option value="in-review">In Review</option>
                       <option value="done">Done</option>
                     </select>

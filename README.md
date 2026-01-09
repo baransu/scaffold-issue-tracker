@@ -4,7 +4,7 @@ A Linear-inspired issue tracking board built with React, TypeScript, and Tailwin
 
 ## Features
 
-- 📋 Kanban board with 5 status columns (Backlog, Todo, In Progress, In Review, Done)
+- 📋 Kanban board with 5 status columns (test1, est2, est3, In Review, Done)
 - 🎯 Create, update, and delete issues with full CRUD operations
 - 🏷️ Label and priority management
 - 👥 Team member assignment
@@ -93,7 +93,7 @@ src/
 ### Issue
 - Identifier (PLS-XXX)
 - Title and description
-- Status (Backlog, Todo, In Progress, In Review, Done)
+- Status (test1, est2, est3, In Review, Done)
 - Priority (None, Low, Medium, High, Urgent)
 - Assignee (team member)
 - Labels (multiple)
