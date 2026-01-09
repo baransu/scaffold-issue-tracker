@@ -14,6 +14,7 @@
   --bg-tertiary: 243 244 246;
   --bg-elevated: 255 255 255;
   --bg-overlay: 0 0 0;
+  --header-gradient: linear-gradient(90deg, #d9d9d9 0%, #939393 68.4%, #737373 100%);
 
   /* Text Colors */
   --text-primary: 31 35 40;
